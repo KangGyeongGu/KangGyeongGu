@@ -20,11 +20,11 @@
 
 **[🔗 CleaningClass](https://github.com/NomadLabs-Studio)** <sub><code>Sole E2E Ownership</code></sub><br>
 A marketing website for a cleaning business where customers can request an estimate online.<br>
-*Website UI/UX design · Online estimate request flow · Admin content management*
+*Website UI/UX design · Online estimate request flow · Admin content management · Technical SEO implementation and consulting*
 
 **[🔗 PairShot](https://github.com/NomadLabs-Studio)** <sub><code>Sole E2E Ownership</code></sub><br>
 A mobile app for capturing and managing before·after photos in field operations.<br>
-*Before·after photo pairing and management · image compositing workflow design*
+*Before·after photo pairing and management · image compositing workflow design · On-site workflow testing with a client*
 
 ### Samsung SW·AI Academy for Youth (SSAFY)
 
@@ -32,7 +32,7 @@ A mobile app for capturing and managing before·after photos in field operations
 
 **[🔗 League of AlgoLogic](https://github.com/SSAFY-13th-2nd-semester-common)** <sub><code>Project Lead · Backend Developer</code></sub><br>
 A web service that combines algorithm coding tests with game mechanics.<br>
-*Real-time in-game logic · Redis Pub/Sub–based broadcasting*
+*Real-time in-game logic · Redis Pub/Sub–based broadcasting · Team coordination & scheduling (Jira, Notion)*
 
 **[🔗 NewSpeaking](https://github.com/SSAFY-13th-2nd-semester-specialization)** <sub><code>Backend Developer</code></sub><br>
 An English conversation practice service with detailed AI-assisted pronunciation analysis.<br>
@@ -40,7 +40,7 @@ An English conversation practice service with detailed AI-assisted pronunciation
 
 **[🔗 AI EMS](https://github.com/SSAFY-13th-2nd-semester-final)** <sub><code>Project Lead · Backend Developer</code></sub><br>
 An AI-assisted system designed to streamline emergency patient transport.<br>
-*MSA architecture design · RabbitMQ-based async queue & event broadcasting*
+*MSA architecture design · RabbitMQ-based async queue & event broadcasting · Team coordination & scheduling (Jira, Notion)*
 
 ### Chonnam National University
 
@@ -51,7 +51,7 @@ A desktop application for searching and managing drug records from DrugBank.<br>
 *DrugBank database schema design · Python CRUD application*
 
 **[🔗 secFTP](https://github.com/KangGyeongGu/secFTP)** <sub><code>Individual Project</code></sub><br>
-A client–server file transfer application for Linux.<br>
+A client–server file transfer protocol application in Linux.<br>
 *User authentication with SHA-512 password · RSA-encrypted session key transfer · AES file encryption*
 
 **[🔗 Multi-Day m-TSP Planning](docs/multi-day-mtsp-thesis.pdf)** <sub><code>Lead Author</code></sub><br>
